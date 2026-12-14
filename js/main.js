@@ -508,7 +508,7 @@
     },
     background: () => {
       const card = el('div', 'acard school');
-      card.innerHTML = `<span class="school-logo">${window.ufLogo ? ufLogo() : ''}</span><p><b>University of Florida</b><br>B.S. data science · B.S. economics<br><span class="dim">class of 2028 · gainesville, fl</span></p>`;
+      card.innerHTML = `<span class="school-logo">${window.ufLogo ? ufLogo() : ''}</span><p><b>University of Florida</b><br>Majors in Data Science and Economics<br><span class="dim">class of 2028 · gainesville, fl</span></p>`;
       return card;
     },
     experience: () => {
